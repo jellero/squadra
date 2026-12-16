@@ -1,0 +1,4 @@
+.pio/
+.vscode/
+*.stl
+__pycache__/
