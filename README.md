@@ -31,3 +31,11 @@ pio device monitor
 
 Poi, sul dispositivo: **Cal. sensore** (6 facce) e **Cal. utensile** sul proprio trapano.
 Dettagli nella sezione 12 di [`PROGETTO.md`](PROGETTO.md).
+
+## Licenza
+
+- **Hardware e documentazione** (`hardware/`, `meccanica/`, `PROGETTO.md`):
+  [CERN-OHL-S-2.0](LICENSES/CERN-OHL-S-2.0.txt)
+- **Software** (`firmware/`, `strumenti/`): [MIT](LICENSES/MIT.txt)
+
+Vedi [`LICENSE`](LICENSE).

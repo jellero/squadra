@@ -1,0 +1,15 @@
+SQUADRA - Copyright (c) 2026 Jacopo Ellero
+
+This repository is dual-licensed by component:
+
+  Hardware design and documentation
+    hardware/, meccanica/, PROGETTO.md, README.md
+    -> CERN Open Hardware Licence Version 2 - Strongly Reciprocal (CERN-OHL-S-2.0)
+       Full text: LICENSES/CERN-OHL-S-2.0.txt
+
+  Software
+    firmware/, strumenti/
+    -> MIT License
+       Full text: LICENSES/MIT.txt
+
+SPDX-License-Identifier: CERN-OHL-S-2.0 AND MIT
